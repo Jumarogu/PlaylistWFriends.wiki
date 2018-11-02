@@ -3,4 +3,4 @@ Playlist with friends is an app that allows you to create a playlist on Spotify 
 ## Main Features
 
 * Create dynamic Spotify playlists based on its member’s preferences.
-Deliver statistics about the playlist such as popular songs, artists, genres.
+* Deliver statistics about the playlist such as popular songs, artists, genres.
