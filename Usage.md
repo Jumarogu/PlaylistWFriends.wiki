@@ -1,4 +1,5 @@
 ### Exploring PlaylistWFriends main features
 
-## UI
-* Home
+## Main Features
+
+**/create** - asdad
