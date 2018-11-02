@@ -5,6 +5,6 @@ Playlist with friends is an app that allows you to create a playlist on Spotify 
 * Create dynamic Spotify playlists based on its member’s preferences.
 * Deliver statistics about the playlist such as popular songs, artists, genres.
 
-## Frameworks
+## Application Requirements
 
-The front-end runs with Angular while the back-end (API) runs with Node.js and MongoDB Atlas Cloud.
+The front-end runs with Angular while the back-end (API) runs with Node.js and MongoDB Atlas Cloud. To learn more please visit the [installation](https://github.com/Jumarogu/PlaylistWFriends/wiki/Installation) page.
