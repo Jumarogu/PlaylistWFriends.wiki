@@ -10,7 +10,7 @@ No, we don't have any limits. Any amount of members can join each playlist.
 
 ## How many songs do you add to the playlist when it is finally generated?
 
-.....
+We generate playlists with 50 tracks. This is an Spotify's API limitation.
 
 ## How do you determine what songs are going to be chosen for the playlist?
 
